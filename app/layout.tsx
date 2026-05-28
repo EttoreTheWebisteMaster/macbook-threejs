@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import Navbar from "@/app/components/Navbar";
 
 export const metadata: Metadata = {
   title: "Macbook Website",
@@ -17,6 +18,7 @@ export default function RootLayout({
     >
       <body>
         <main>
+          <Navbar />
           {children}
         </main>
       </body>
